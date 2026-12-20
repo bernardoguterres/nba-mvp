@@ -160,7 +160,7 @@ SHAP (SHapley Additive exPlanations) values reveal which features drive XGBoost 
 9. **DRB** (0.00107): Defensive rebounds—versatility signal
 10. **W** (0.00074): Team wins—team success signal
 
-![SHAP Beeswarm Plot](outputs/figures/shap_beeswarm.png)
+The SHAP beeswarm plot is written to `outputs/figures/shap_beeswarm.png` when the pipeline runs; generated outputs are not committed.
 
 **Concrete Insight**: PTS_R (era-normalized points ratio) has the highest SHAP importance—this captures relative scoring dominance adjusted for league-wide trends. A player averaging 30 PPG when the league average is 20 (PTS_R = 1.5) signals MVP caliber more than 30 PPG when league average is 25 (PTS_R = 1.2). This explains why the model successfully adapts across different eras (1990s defense-first vs 2020s high-scoring).
 
@@ -421,4 +421,3 @@ Each run logs:
 ---
 
 **License**: MIT
-**Contact**: +447440474550
