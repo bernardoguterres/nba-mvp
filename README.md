@@ -228,7 +228,7 @@ nbaMVPPredictor/
 **Quick Start (Production):**
 ```bash
 # 1. Clone repository
-git clone https://github.com/bernardoguterres/nbaMVPPredictor
+git clone https://github.com/bernardoguterres/nba-mvp
 cd nbaMVPPredictor
 
 # 2. Install dependencies
@@ -245,7 +245,7 @@ python run_pipeline.py
 **Development Setup:**
 ```bash
 # 1. Clone repository
-git clone https://github.com/bernardoguterres/nbaMVPPredictor
+git clone https://github.com/bernardoguterres/nba-mvp
 cd nbaMVPPredictor
 
 # 2. Install development dependencies (includes testing, linting, type checking)
