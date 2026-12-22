@@ -27,7 +27,7 @@ jobs:
         run: pip install -r requirements-dev.txt
 
       # ── Lint ────────────────────────────────────────────────────────────────
-      - name: Lint with ruff (advisory: existing code has 59 findings)
+      - name: "Lint with ruff (advisory, existing code has 59 findings)"
         continue-on-error: true
         run: ruff check .
 
@@ -39,6 +39,6 @@ jobs:
         run: pytest --tb=short
 
       # ── Type check ──────────────────────────────────────────────────────────
-      - name: Type check with mypy (advisory: existing findings)
+      - name: "Type check with mypy (advisory, existing findings)"
         continue-on-error: true
         run: mypy src/ --ignore-missing-imports --no-error-summary
